@@ -1,0 +1,6 @@
+{
+  "name": "Lúmen Solis",
+  "description": "Engenharia fotovoltaica premium e soluções de iluminação inteligente LED integradas para alta eficiência energética.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
